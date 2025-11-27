@@ -1,0 +1,47 @@
+.section {
+  padding: 20px;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #222; /* you can remove or change */
+}
+
+.section p {
+  margin-bottom: 16px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.section h2,
+.section h3,
+.section h4,
+.section h5 {
+  margin: 16px 0 10px 0;
+  font-weight: 600;
+ 
+}
+
+.section ol,
+.section ul {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.section li {
+  margin-bottom: 8px;
+}
+
+.section .custom-list{
+    list-style: none;
+}
+
+.section .custom-list li::before{
+    content: "✔️";
+    margin-right: 8px;
+}
+.section span {
+  display: block;
+  margin-top: 12px;
+  font-weight: 500;
+}
